@@ -34,7 +34,7 @@ Sustainability is also often conceived of as a twin transformation with digitali
 
 The AI Transformation exemplifies this by making the impact and cost of biophysical limits visible instead of hiding them behind the blinders of the constructs of our current socio economic and cultural systems and paradigms.
 
-AI technolgoies expose like no other the direct connection of digital technologies to their biophysical realities - transforming like algorithms- (for Trading for instance) the physical space of urban centres, rural villages and landscapes, when released into use, directly impacting the** WATER ENERGY FOOD NEXUS** on the one hand - highlighting the need avoid forfeiting the future of "flourishing" for all on the other. Lowlighting the technical to highlight the way a systems embeds itself in its environment - beyond - user centricity- and energy efficiency- to include full material managment.
+AI technolgoies expose like no other the direct connection of digital technologies to their biophysical realities - transforming like algorithms- (for Trading for instance) the physical space of urban centres, rural villages and landscapes, when released into use, directly impacting the** WATER ENERGY FOOD NEXUS** on the one hand - highlighting the need avoid forfeiting the future of "flourishing" for all on the other. Lowlighting the technical to highlight the way a systems embeds itself in its environment - beyond - user centricity- and energy efficiency- to include full material managment for example. Acknowledging that this is aspirational, we understand that...
 
  ## Starting Point: 
 
