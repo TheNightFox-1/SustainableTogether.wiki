@@ -1,12 +1,12 @@
-Welcome to the INCOSE Sustainability Working Group  and "SustainableTogether Project" wiki!
+**Welcome to the INCOSE Sustainability Working Group  and "SustainableTogether Project" wiki!**
 
 Hi fellow travellers we are glad to see you here, to join us in our collectif learning curve and process about how to transform SE into a 'sustainble discipline that serves to....(...)
 
-Credo
+**Credo**
 We acknowledge that we do not not have all the answer and that we share this space together with you! 
 Please show up with "humility" in our multi disciplinary inter disciplinary and hopefully transdisciplinary space - to - inform - teach - learn from each other. At a basic level it could be seen as the "enabling a nuanced understanding of how an entity relates to its environment." which we also need to learn and practice amongst each other - please listen first, be prepared to reconsider, remain open...
 
-"Enabling a nuanced understanding of how an entity relates to its enviornment is a 21st century skill"
+**"Enabling a nuanced understanding of how an entity relates to its enviornment is a 21st century skill"**
 
 **# Introduction to INCOSE SWG **
 > > Preamble
@@ -22,7 +22,7 @@ Please show up with "humility" in our multi disciplinary inter disciplinary and 
 
 > > pose the direct connection of digital technologies to their biophysical realities - transforming like algorithms- (for Trading) the physical space of urban centres. rural villages and landscapes, when released into use, directly impacting the WATER ENERGY FOOD NEXUS on the one hand - and not forfeiting the future of "flourishing" for all on the other.
 
-## Starting Point: Recognition that sustainability sits on  a
+## Starting Point: Recognition that sustainability sits on a spectrum - weak - strong sustainability - with increasing weight given to concepts beyond 'sustainability defintions" - like flourshing , well being, and regeneration. All of the latter distinguish themselves by pursuing 'thriveability" as a strategic objectiv across all realms of 'sustainable action'. ![alt](url)
 
 > > group discussion about scope and aims, short and long-term ongoing 
 
@@ -66,13 +66,30 @@ link to website
 ## **### Meetings and Schedule**
 ### 1: Biweekly meetings of the SWG - Wednesdays 
 ### 2:
-### Regular working session of the group - independant of the work being done in the "Sustainable Together Project"
+### Regular working session of "Sustainable Together Project": Bi-weekly Mondays
+The "Sustainable Together Project or Initaitive" is independant of the work being done in other work streams 
 
-### 2: Webinar Series - Monthly
+### 2: Webinar Series - Monthly (between August 2025 - April 2026) bi monthly to accomodate 
+rapid learning of non CAB / Non Standardized Sustainbility fundamentals on the edge of SE to explore and speed up the learning curve of members
+
+## **Webinar series:**
+
+### Initial scope is to rapidly surface knowledge inside and outside INCOSE primarly linked to strong sustainability!
+### The aim was to help SE community to 'explore' widely around "strong sustainability" to gauge what is the edge and State of the Art in fields such as 
+### sustainable business modeling ( from Business and Business school perspective) - what is state of the Art in Metrics for strongl sustainability and ### to showcase why the current reporting tools do not deliver 'sustainable' outcomes - or - what to consider before automating LCA etc
+### Exploration looks by definition not at what you know at can easily iterate around or at standard practice but seeks out novelty - niche and non conventional wasy of doing things - which is at the antipode of SE and Engineering practice
 
 
+### SWS Group regular work group streams for work products and beyond linked to sustainable togeher or to regular Working Group Business
 
-### SWS Group regular work group streams
+***  Aliresis **
+Introduction: Combining SE and Sustainability means that the two communities must understand each other, and in particular share concepts and processes. That's why AFIS ISDR Technical Committee (Sustainable & Responsible Systems Engineering WG) and INCOSE Sustainability WG share the importance of comparing references on both sides, for instance through SE and Sustainability standards, so to avoid misunderstanding and to align common actions. AFIS will present the starting project ALIRESIS (ALIgnment of REferences in Sustainability and SE), and the discussion will allow to get feedback and refine the way to organize efficient work with a brother Project at SWG.
 
-```* Aliresis 
+*** Rebound**
+
+*** Sustainable Together work streams**
+### * 
+### * Systems Thinking / Systems Dynamics for Circularity (?)
+### * LCA
+### * Strongly Sustainable Business Models
  
