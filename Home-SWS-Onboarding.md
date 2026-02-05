@@ -94,7 +94,8 @@ TBD
 
         "Sustainable Together Project" Working group meeting Bi-weekly meetings: 1st/3rd Mondays of month: @11am ET/ 4pm UTC / 5pm CET
 
-*   **4. "SWS Webinar Series" monthly from June 2026 
+
+*   **4. "SWS Webinar Series" monthly from June 2026
 
         last Wednesday month, @11am ET/ 4pm UTC / 5pm CET
 
@@ -103,49 +104,51 @@ TBD
 
 ## **Activities**
    
-### SWG regular work group: INCOSE work products/work streams
+### SWG INCOSE work products/work streams
 
 ***
 
-* ### **Aliresis **
+* #### Aliresis 
 Introduction: Combining SE and Sustainability means that the two communities must understand each other, and in particular share concepts and processes. That's why AFIS ISDR Technical Committee (Sustainable & Responsible Systems Engineering WG) and INCOSE Sustainability WG share the importance of comparing references on both sides, for instance through SE and Sustainability standards, so to avoid misunderstanding and to align common actions. AFIS will present the starting project ALIRESIS (ALIgnment of REferences in Sustainability and SE), and the discussion will allow to get feedback and refine the way to organize efficient work with a brother Project at SWG.
 
 ***
 
-* ### **Rebound**
+* #### Rebound
 TBD
 
 
 ***
 
-* **The "Sustainable Together Project Initiative"**
+* ####  The "Sustainable Together Project Initiative"
+
+"Sustainable Together" is one of the activities of the SWG intitiated and led by Hamza Bassam
 
 > The "Sustainable Together Project"
-> Initially set up to transform an existing conventional Business Model of a PV Company to
+> Initially set up to transform an existing conventional Business Model of a PV Company to:
+
 > a) be fully circular technical and biological cycle and/or regenerative
 > b) work digitze and transform the entire Product life cycle 
 > c) be socially just and inclusive 
     this project has evolved - see below in activities
 
-***"Sustainable Together" project work streams**
-"Sustainable Together" is one of the activities of the SWG intitiated and led by Hamza Bassam
-
 It is a "community work project" called "Sustainable Together" started IW 2025 initially with the aim to:
 
-* **Transform and digitize a conventional or "weak sustainabilty" business model' into a"strongly sustainab" one 
-* **Ensure all aspects of the pillars of the sustainability questions are being met in particular through addressing underserved socially excluded communities or groups in the energy transition... 
+* **Transform and digitize a conventional or "weak sustainabilty" business model' into a"strongly sustainable" one** 
+* **Ensure all aspects of the pillars of the sustainability questions are being met in particular through addressing underserved socially excluded communities or groups in the energy transition...** 
 
-(this initial project idea might undergo change over time due to the collectif learning curves and the consideration of a twin and digital transition rather than - a consecutive or non integrative approach to the business transformation)
+>(this initial project idea might undergo change over time due to the collectif learning curves and the consideration of a twin and digital transition   rather than - a consecutive or non integrative approach to the business transformation)
 
-Amongst other, the project seeks to inform the SE Process by addressing perceived gap's between **Enterprise Architecture, Business Model and Business Model Re-engineering**, to translate this into MBSE models, made available in an open source project on github, with the purpose of creating a digital knowledge hub, a reference space and a germ for reaching higher levels of strongly sustainable impacts across the social and environmental realm technical realm or to inform future eco-socio-technical system design.
+>Amongst other, the project seeks to inform the SE Process by addressing perceived gap's between **Enterprise Architecture, Business Model and Business   Model Re-engineering**, to translate this into MBSE models, made available in an open source project on github, with the purpose of creating a digital knowledge hub, a reference space and a germ for reaching higher levels of strongly sustainable impacts across the social and environmental realm technical realm or to inform future eco-socio-technical system design.
 
-We acknowledge the fact that business models are not set in stone and not roadmaps or business plans - the exploration seeks to develop a flexible layor for 'exploration' of viable alternatives - and - recognizes that is does not operate in the 'exploitation' side of business process often linked to big industrial players like CAB companies. But the same way that CAB companies create hybrid innovation spaces open to start up - co-creation- in order to create explorative capabilities - the - "Sustainable Together Project" seeks to provide a secure applied learning space with a concrete case study and contrete tools ...
+>We acknowledge the fact that business models are not set in stone and not roadmaps or business plans - the exploration seeks to develop a flexible layor for 'exploration' of viable alternatives - and - recognizes that is does not operate in the 'exploitation' side of business process often linked to big industrial players like CAB companies. But the same way that CAB companies create hybrid innovation spaces open to start up - co-creation- in order to create explorative capabilities - the - "Sustainable Together Project" seeks to provide a secure applied learning space with a concrete case study and contrete tools ...
 
-sub work streams in the "Sustainable Together Project" share a joint space with the SWG activites but happen under the 'Sustainable Together project Umbrella"
+**"Sustainable Together" project work streams:**
 
-* **Systems Thinking / Systems Dynamics for Circularity (?)**
-* **LCA**
-* **Strongly Sustainable Business Models**
+>sub work streams in the "Sustainable Together Project" share a joint space with the SWG activites but happen under the 'Sustainable Together project Umbrella"
+
+> * **Systems Thinking / Systems Dynamics for Circularity (?)**
+> * **LCA**
+> * **Strongly Sustainable Business Models**
 
 ***
 
