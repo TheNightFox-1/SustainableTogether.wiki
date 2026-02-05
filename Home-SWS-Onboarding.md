@@ -18,9 +18,13 @@ Hi fellow travellers we are glad to see you here, to join us in our collectif le
 
 "Sustainability" is a mega trend identified in the INCOSE Vision 35 for the fulfilment of Systems Engineering discipline and serves as a catalyst for              positive change towards" - 'ecologically sound and socially just system' delivery across a wide range of traditional and increasingly non traditional INCOSE / Systems Engineering 'realms'. 
 
-Deliverying "Sustainable systems" thus becomes a strategic value and a civilizational need. Within INCOSE we recognize that 'sustainability and the     work accomplished by this group' is foundational - cross cutting- inter/multi and transdisciplinary - extends into 'wider system boundaries across     systems/society/nature. 
+Deliverying "Sustainable systems" thus becomes a strategic value and a civilizational need. Within INCOSE we recognize that 'sustainability and the     work accomplished by this group' is foundational - cross cutting- inter/multi and transdisciplinary - extends into 'wider system boundaries across     systems/society/nature but at the same in day to day operations necessitates reduction, narrower viewpoints and exection spaces. 
 
-In view of the transformative nature of 'sustainability' - we acknowledge a tension between exploration and exploitation - which can be seen in some of our activities - for instance the webinare series and "Sustainable Together Initiative" - are on the'exploration' side -AliResis project and work stream would be on the exploitation side.
+In view of the transformative nature of 'sustainability' - we acknowledge a tension between exploration and exploitation - which can be seen in some of our activities - for instance the webinar series and "Sustainable Together Initiative" - are on the'exploration' side -AliResis project and work stream would be on the exploitation side.
+
+Adopting this 'polarity might also prove to be a productive approach to adopt "both and" considered strong sustainability and weak sustainability' not as bad and good approaches but a field which needs a dynamical interplay feeding into the existing and or the non existing at the same time. 
+
+We need all approaches and all hands on deck ... 
 
 ***
 
