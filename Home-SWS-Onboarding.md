@@ -8,7 +8,7 @@ Hi fellow travellers we are glad to see you here, to join us in our collectif le
 
     We acknowledge that we do not not have all the answer and that we share this space together with you!
 
-    Please show up with "humility" in our multi- inter and hopefully transdisciplinary space 
+    Please show up with "humility" in our multi-, inter and hopefully transdisciplinary space 
     - to - inform - teach - learn  from each other. - please listen first, be prepared to reconsider, and remain open 
 
 
@@ -38,9 +38,11 @@ AI technolgoies expose like no other the direct connection of digital technologi
 
  ## Starting Point: 
 
- *   **We recognize that sustainability sits on a spectrum**
+ *   **We recognize that sustainability sits on a dynamic spectrum with inherent polarities**, is a multilevel endeavour, that all approaches are valid and necessary to raise the tide
 
-   * **Fom - weak - to - strong sustainability - with increasing weight given to concepts beyond traditional 'sustainability defintions"** 
+ *  **simultaneously hospicing existing systems and building the 'new', re-contextualizing locally can mean many things 
+
+   * **Fom - weak - to - strong  on the one hand sustainability - with increasing weight given to concepts beyond traditional 'sustainability defintions"** on the other
 
    * **like flourshing , well being, and regeneration.**
 
