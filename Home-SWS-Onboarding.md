@@ -185,7 +185,7 @@ Exploration looks by definition not at what you know at can easily iterate aroun
 
 **Part 2:** June 2026 - December 2026
 
-
+Focus on Industry and CAB state of the ART
 
 
 
