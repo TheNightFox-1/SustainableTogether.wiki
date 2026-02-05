@@ -92,7 +92,7 @@ TBD
 
 *   **3. "Sustainable Together Project" Working group meeting:**
 
-        "Sustainable Together Project" Working group meeting Bi-weekly meetings: 1st/3rd Mondays of month: @11am ET/ 4pm UTC / 5pm CET
+        "Sustainable Together Project" meetings Bi-weekly meetings: 1st/3rd Mondays of month: @11am ET/ 4pm UTC / 5pm CET
 
 
 *   **4. "SWS Webinar Series" monthly from June 2026
