@@ -165,8 +165,9 @@ It is a "community work project" called "Sustainable Together" started IW 2025 i
 ### Webinar Series
 
  - Monthly (between August 2025 - April 2026) bi-monthly to accomodate rapid learning and exploration mode 
-   non CAB / Non Standardized Sustainbility fundamentals on the edge of SE and in strong sustainability spaces 
-   to explore and speed up the learning curve of members
+ - June 2026 - December 2026 monthly
+
+Focus on Industry and CAB state of the ART
 
 ###  **Webinar series:**
 
