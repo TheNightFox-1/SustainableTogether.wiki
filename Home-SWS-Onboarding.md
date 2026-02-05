@@ -4,14 +4,15 @@ Hi fellow travellers we are glad to see you here, to join us in our collectif le
 
 **Credo**
 
-We acknowledge that we do not not have all the answer and that we share this space together with you! 
-Please show up with "humility" in our multi disciplinary inter disciplinary and hopefully transdisciplinary space - to - inform - teach - learn from each other. - please listen first, be prepared to reconsider, remain open
+   We acknowledge that we do not not have all the answer and that we share this space together with you! 
+   Please show up with "humility" in our multi disciplinary inter disciplinary and hopefully transdisciplinary space - to - inform - teach - learn from             each other.   - please listen first, be prepared to reconsider, remain open 
+
 
 ## Introduction to INCOSE SWG
 
 **Preamble**
 
-"Sustainability" is a mega trend identified in the INCOSE Vision 35 for the fulfilment of Systems Engineering discipline and serves as a catalyst for "positive change towards" - 'ecologically sound system delivery across a wide range of traditional and increasingly non traditional INCOSE / Systems Engineering 'realms'. Deliverying "Sustainable systems" thus becomes a strategic value and a civilizational need. Within INCOSE we recognize that 'sustainability and the work accomplished by this group' is foundational - cross cutting- inter/multi and transdisciplinary - extends into 'wider system boundaries across systems/society/nature. 
+   "Sustainability" is a mega trend identified in the INCOSE Vision 35 for the fulfilment of Systems Engineering discipline and serves as a catalyst for              positive change towards" - 'ecologically sound system delivery across a wide range of traditional and increasingly non traditional INCOSE / Systems Engineering 'realms'. Deliverying "Sustainable systems" thus becomes a strategic value and a civilizational need. Within INCOSE we recognize that 'sustainability and the work accomplished by this group' is foundational - cross cutting- inter/multi and transdisciplinary - extends into 'wider system   boundaries across systems/society/nature. 
 
 ***
 
