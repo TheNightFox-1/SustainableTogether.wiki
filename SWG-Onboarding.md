@@ -6,7 +6,7 @@ Hi fellow travellers we are glad to see you here, to join us in our collectif le
 
 ## **Credo**
 
-    We acknowledge that we do not not have all the answer and that we share this space together with you!
+    We acknowledge that we do not not have all the answers and that we share this space together with you!
 
     Please show up with "humility" in our multi-, inter and hopefully transdisciplinary space 
     - to - inform - teach - learn  from each other. - please listen first, be prepared to reconsider, and remain open 
@@ -30,11 +30,13 @@ We need all approaches and all hands on deck ...
 
 In this sense - it has to be recognized that each INCOSE working group potentially has a stake in 'sustainability' and/or the Sustainability working group for INCOSE - which makes the "SWG" effectively a group of groups - needing to federate the contentious notions of sustainability across a wide range of disciplines, cultural and geographic difference, chasms, interpretation/expression and individual preoccuptions.
 
-Sustainability is also often conceived of as a twin transformation with digitalization - which exacerbates the need to getting the notions of 'what do biophysical limits' for digitization 'mean', 'right'. 
+Sustainability is also often conceived of as a twin transformation with digitalization - in engineering and business environments - which exacerbates the need to getting the notions of 'what do biophysical limits' for digitization 'mean', 'right'. 
 
 The AI Transformation exemplifies this by making the impact and cost of biophysical limits visible instead of hiding them behind the blinders of the constructs of our current socio economic and cultural systems and paradigms.
 
-AI technolgoies expose like no other the direct connection of digital technologies to their biophysical realities - transforming like algorithms- (for Trading for instance) the physical space of urban centres, rural villages and landscapes, when released into use, directly impacting the** WATER ENERGY FOOD NEXUS** on the one hand - highlighting the need to avoid forfeiting the future of "flourishing" for all, on the other. Lowlighting the technical to highlight the way a systems embeds itself in its environment - beyond - user centricity- and energy efficiency- to include full material managment for example. Acknowledging that this is aspirational, we understand that...
+AI technolgoies - Data Centres expose like no other the direct connection of digital technologies to their biophysical realities - transforming like algorithms- (for Trading for instance) the physical space of urban centres, rural villages and landscapes, when released into use, directly impacting the** WATER ENERGY FOOD NEXUS** on the one hand - highlighting the need to avoid forfeiting the future of "flourishing" for all, on the other. Lowlighting the technical to highlight the way a systems embeds itself in its environment - beyond - user centricity- and energy efficiency- to include full material managment for example.  Acknowledging that this is aspirational, we understand that...
+
+With the next new 'techno-solutionist' approach to the AI Data Centre problem of WEF - has been to suggest space near orbit data centres instead - we might use this as a good example too begin with - ie. this exemplifies the blind spots - while sun/energy might be abundant cooling assured - what about the material footprints?
 
  ## Starting Point: 
 
@@ -189,7 +191,7 @@ Exploration looks by definition not at what you know at can easily iterate aroun
 
 **Part 2:** June 2026 - December 2026
 
-Focus on Industry and CAB state of the ART
+Focus on Industry and CAB state of the ART or things from literature reviews
 
 
 
