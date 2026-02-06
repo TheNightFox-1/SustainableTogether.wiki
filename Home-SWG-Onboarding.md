@@ -72,19 +72,19 @@ TBD
 
 * **3 Co-Chairs:**
 
-* **Core team group note:** (number of members needs to be increased)
+* **Core team:** (number of members needs to be increased)
 
 * **Regular Sustainability Working group:** open to non INCOSE members
 
 * **Work Streams**
 
-*  **"Sustainable Together" Project working group:**  open to non INCOSE members
+* **"Sustainable Together" Project working group:**  open to non INCOSE members
 
 
 
 ### Structure
 
-#### Meetings and Schedule
+#### Meetings and Schedule:
 
   **1. SWG Core Team Meetings**
 
@@ -101,10 +101,11 @@ TBD
         "Sustainable Together Project" meetings Bi-weekly meetings: 1st/3rd Mondays of month: @11am ET/ 4pm UTC / 5pm CET
 
 
-  **4. "SWS Webinar Series" monthly from June 2026
+  **4. "SWS Webinar Series" monthly from June 2026**
 
         last Wednesday month, @11am ET/ 4pm UTC / 5pm CET
 
+        bi-monthly until May 2026
 
 
 
@@ -160,23 +161,23 @@ It is a "community work project" called "Sustainable Together" started IW 2025 i
 
 >sub work streams in the "Sustainable Together Project" share a joint space with the SWG activites but happen under the 'Sustainable Together project Umbrella"
 
-> * **Systems Thinking / Systems Dynamics for Circularity (?)**
-> * **LCA**
+> * **Systems Thinking / Systems Dynamics for Circularity (?)** : meeting Wednesday afternoons ET 
+> * **LCA** - 
 > * **Strongly Sustainable Business Models**
 
 ***
 
 ### Webinar Series
 
- - Monthly (between August 2025 - April 2026) bi-monthly to accomodate rapid learning and exploration mode 
- - June 2026 - December 2026 monthly
+ - between August 2025 - May 2026: bi-monthly to accomodate rapid learning and exploration mode 
+ - From June 2026 - December 2026 monthly
 
-Focus on Industry and CAB state of the ART
+   if we find someone with time to surface - Focus on Industry and CAB state of the ART - if not State of Art from Literature reviews
 
 ###  **Webinar series:**
 
 **Part 1:** August 2025 - May 2026 : **Focus on Exploration- Strong Sustainability**
- - Water Energy / Food Nexus - authentic Sustainability Measurement State of the Art vs Weak Sustainability
+ - Sustainable Business Models / Water Energy / Food Nexus - authentic Sustainability Measurement State of the Art vs Weak Sustainability
 
 Initial scope is to rapidly surface knowledge inside and outside INCOSE primarly linked to strong sustainability!
 
