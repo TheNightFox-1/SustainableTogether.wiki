@@ -174,8 +174,6 @@ It is a "community work project" called "Sustainable Together" started IW 2025 i
 
    if we find someone with time to surface - Focus on Industry and CAB state of the ART - if not State of Art from Literature reviews
 
-###  **Webinar series:**
-
 **Part 1:** August 2025 - May 2026 : **Focus on Exploration- Strong Sustainability**
  - Sustainable Business Models / Water Energy / Food Nexus - authentic Sustainability Measurement State of the Art vs Weak Sustainability
 
