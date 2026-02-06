@@ -86,22 +86,22 @@ TBD
 
 #### Meetings and Schedule
 
-*   **1. SWG Core Team Meetings**
+  **1. SWG Core Team Meetings**
 
         SWG Core Team Meetings Bi-weekly meetings: 2.nd/4th Wednesdays of month: @11 am ET / 4pm UTC / 5 pm CET
 
 
-*   **2. SWG Meetings:**
+ **2. SWG Meetings:**
 
         SWG Meetings Bi-weekly meetings: 1st/3rd Wednesdays of month: @ 11am ET/ 4pm UTC / 5pm CET
 
 
-*   **3. "Sustainable Together Project" Working group meeting:**
+  **3. "Sustainable Together Project" Working group meeting:**
 
         "Sustainable Together Project" meetings Bi-weekly meetings: 1st/3rd Mondays of month: @11am ET/ 4pm UTC / 5pm CET
 
 
-*   **4. "SWS Webinar Series" monthly from June 2026
+  **4. "SWS Webinar Series" monthly from June 2026
 
         last Wednesday month, @11am ET/ 4pm UTC / 5pm CET
 
