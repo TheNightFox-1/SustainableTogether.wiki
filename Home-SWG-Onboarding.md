@@ -18,11 +18,11 @@ Hi fellow travellers we are glad to see you here, to join us in our collectif le
 
 "Sustainability" is a mega trend identified in the INCOSE Vision 35 for the fulfilment of Systems Engineering discipline and serves as a catalyst for              positive change towards" - 'ecologically sound and socially just system' delivery across a wide range of traditional and increasingly non traditional INCOSE / Systems Engineering 'realms'. 
 
-Deliverying "Sustainable systems" thus becomes a strategic value and a civilizational need. Within INCOSE we recognize that 'sustainability and the     work accomplished by this group' is foundational - cross cutting- inter/multi and transdisciplinary - extends into 'wider system boundaries across     systems/society/nature but at the same in day to day operations necessitates reduction, narrower viewpoints and exection spaces. 
+Deliverying "Sustainable systems" thus becomes a strategic value and a civilizational need. Within INCOSE we recognize that 'sustainability and the     work accomplished by this group' is foundational - cross cutting- inter/multi and transdisciplinary - extends into 'wider system boundaries across     systems/society/nature but at the same in day to day operations necessitates reduction, narrower viewpoints and execution spaces. 
 
 In view of the transformative nature of 'sustainability' - we acknowledge a tension between exploration and exploitation - which can be seen in some of our activities - for instance the webinar series and "Sustainable Together Initiative" - are on the'exploration' side -AliResis project and work stream would be on the exploitation side.
 
-Adopting this 'polarity might also prove to be a productive approach to adopt "both and" considered strong sustainability and weak sustainability' not as bad and good approaches but a field which needs a dynamical interplay feeding into the existing and or the non existing at the same time. 
+Adopting this 'polarity might also prove to be a productive approach to adopt "both and"  views - considered strong sustainability and weak sustainability' not as bad and good approaches but a field which needs a dynamical interplay feeding into the existing and or the non existing at the same time. 
 
 We need all approaches and all hands on deck ... 
 
@@ -34,7 +34,7 @@ Sustainability is also often conceived of as a twin transformation with digitali
 
 The AI Transformation exemplifies this by making the impact and cost of biophysical limits visible instead of hiding them behind the blinders of the constructs of our current socio economic and cultural systems and paradigms.
 
-AI technolgoies expose like no other the direct connection of digital technologies to their biophysical realities - transforming like algorithms- (for Trading for instance) the physical space of urban centres, rural villages and landscapes, when released into use, directly impacting the** WATER ENERGY FOOD NEXUS** on the one hand - highlighting the need avoid forfeiting the future of "flourishing" for all on the other. Lowlighting the technical to highlight the way a systems embeds itself in its environment - beyond - user centricity- and energy efficiency- to include full material managment for example. Acknowledging that this is aspirational, we understand that...
+AI technolgoies expose like no other the direct connection of digital technologies to their biophysical realities - transforming like algorithms- (for Trading for instance) the physical space of urban centres, rural villages and landscapes, when released into use, directly impacting the** WATER ENERGY FOOD NEXUS** on the one hand - highlighting the need to avoid forfeiting the future of "flourishing" for all, on the other. Lowlighting the technical to highlight the way a systems embeds itself in its environment - beyond - user centricity- and energy efficiency- to include full material managment for example. Acknowledging that this is aspirational, we understand that...
 
  ## Starting Point: 
 
@@ -126,6 +126,10 @@ TBD
 ***
 
 * WEFO
+
+***
+
+* ### TechnoSolutionism
 
 ***
 
