@@ -131,6 +131,9 @@ TBD
 * WEFO
 
 ***
+SEBok 8, SEBok -, Primer ...
+
+***
 
 * ### TechnoSolutionism
 
@@ -194,5 +197,12 @@ Exploration looks by definition not at what you know at can easily iterate aroun
 Focus on Industry and CAB state of the ART or things from literature reviews
 
 
+***
+### Tools
+
+- github 
+- youtube channel (TBD)
+- Telegram group (ask for access by contacting co-chair)
+- INCOSE suite of tools for members
 
  
