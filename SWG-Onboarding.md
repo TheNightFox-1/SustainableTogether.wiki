@@ -122,24 +122,25 @@ Introduction: Combining SE and Sustainability means that the two communities mus
 
 ***
 
-* #### Rebound
+* ####  Rebound
 TBD
 
 
 ***
 
-* WEFO
-
-***
-SEBok 8, SEBok -, Primer ...
+* ###   WEFO
 
 ***
 
-* ### TechnoSolutionism
+* ###   SEBok 8, SEBok -, Primer ...
 
 ***
 
-* ####  The "Sustainable Together Project Initiative"
+* ###  TechnoSolutionism
+
+***
+
+* #### The "Sustainable Together Project Initiative"
 
 "Sustainable Together" is one of the activities of the SWG intitiated and led by Hamza Bassam
 
