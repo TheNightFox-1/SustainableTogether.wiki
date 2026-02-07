@@ -69,7 +69,7 @@ TBD
 
 TBD
 
-## Form, Structure and Operations of the SWG: 
+## Form, Structure and Acttivities of the SWG: 
 
 ### **Form**
 
@@ -118,8 +118,12 @@ TBD
 
 ***
 
-* #### Aliresis 
+* #### AlIRESIS 
 Introduction: Combining SE and Sustainability means that the two communities must understand each other, and in particular share concepts and processes. That's why AFIS ISDR Technical Committee (Sustainable & Responsible Systems Engineering WG) and INCOSE Sustainability WG share the importance of comparing references on both sides, for instance through SE and Sustainability standards, so to avoid misunderstanding and to align common actions. AFIS will present the starting project ALIRESIS (ALIgnment of REferences in Sustainability and SE), and the discussion will allow to get feedback and refine the way to organize efficient work with a brother Project at SWG.
+
+Contact: Guilleaum Belloncle
+
+work stream group meetings: TBD
 
 ***
 
@@ -130,15 +134,19 @@ TBD links to Social WG
 ***
 
 * ###   WEFO
-link to
+ongoing - link to
+meetings TDB
 
 ***
 
 * ###   SEBok 8, SEBok -, Primer ...
+ meetings in general SWG meetings
 
 ***
 
 * ###  TechnoSolutionism
+TBD
+contact Alan Dauron
 
 ***
 
@@ -159,45 +167,50 @@ It is a "community work project" called "Sustainable Together" started IW 2025 i
 * **Transform and digitize a conventional or "weak sustainabilty" business model' into a"strongly sustainable" one** 
 * **Ensure all aspects of the pillars of the sustainability questions are being met in particular through addressing underserved socially excluded communities or groups in the energy transition...** 
 
->(this initial project idea might undergo change over time due to the collectif learning curves and the consideration of a twin and digital transition   rather than - a consecutive or non integrative approach to the business transformation)
+   >(this initial project idea might undergo change over time due to the collectif learning curves and the consideration of a twin and digital transition   rather than - a consecutive or non integrative approach to the business transformation)
 
->Amongst other, the project seeks to inform the SE Process by addressing perceived gap's between **Enterprise Architecture, Business Model and Business   Model Re-engineering**, to translate this into MBSE models, made available in an open source project on github, with the purpose of creating a digital knowledge hub, a reference space and a germ for reaching higher levels of strongly sustainable impacts across the social and environmental realm technical realm or to inform future eco-socio-technical system design.
+   >Amongst other, the project seeks to inform the SE Process by addressing perceived gap's between **Enterprise Architecture, Business Model and Business   Model Re-engineering**, to translate this into MBSE models, made available in an open source project on github, with the purpose of creating a digital knowledge hub, a reference space and a germ for reaching higher levels of strongly sustainable impacts across the social and environmental realm technical realm or to inform future eco-socio-technical system design.
 
->We acknowledge the fact that business models are not set in stone and not roadmaps or business plans - the exploration seeks to develop a flexible layor for 'exploration' of viable alternatives - and - recognizes that is does not operate in the 'exploitation' side of business process often linked to big industrial players like CAB companies. But the same way that CAB companies create hybrid innovation spaces open to start up - co-creation- in order to create explorative capabilities - the - "Sustainable Together Project" seeks to provide a secure applied learning space with a concrete case study and contrete tools ...
+   >We acknowledge the fact that business models are not set in stone and not roadmaps or business plans - the exploration seeks to develop a flexible layor for 'exploration' of viable alternatives - and - recognizes that is does not operate in the 'exploitation' side of business process often linked to big industrial players like CAB companies. But the same way that CAB companies create hybrid innovation spaces open to start up - co-creation- in order to create explorative capabilities - the - "Sustainable Together Project" seeks to provide a secure applied learning space with a concrete case study and contrete tools ...
 
 **"Sustainable Together" project work streams:**
 
->sub work streams in the "Sustainable Together Project" share a joint space with the SWG activites but happen under the 'Sustainable Together project Umbrella"
+> **sub work streams in the "Sustainable Together Project"** share a joint space with the SWG activites but happen under the 'Sustainable Together project Umbrella"
 
-> * **Systems Thinking / Systems Dynamics for Circularity (?)** : meeting Wednesday afternoons ET 
-> * **LCA** - 
-> * **Strongly Sustainable Business Models**
+> * **Systems Thinking / Systems Dynamics for Circularity (?)** : meeting Wednesday afternoons ET contact Ivan Taylor
+> * **LCA** - contact Hamza
+> * **Strongly Sustainable Business Models** contact Hamza or Christopher Dormeier or Kai
 
 ***
 
 ### Webinar Series
 
- - between August 2025 - May 2026: bi-monthly to accomodate rapid learning and exploration mode 
- - From June 2026 - December 2026 monthly
+ - **August 2025 - May 2026:** bi-monthly to accomodate rapid learning and exploration mode 
+ - **June 2026 - December 2026 ** monthly
 
-   if we find someone with time to surface - Focus on Industry and CAB state of the ART - if not State of Art from Literature reviews
-
-**Part 1:** August 2025 - May 2026 : **Focus on Exploration- Strong Sustainability**
- - Sustainable Business Models / Water Energy / Food Nexus - authentic Sustainability Measurement State of the Art vs Weak Sustainability
+   
+**Part 1:** August 2025 - May 2026 : **Focus on Exploration- Strong Sustainability** and beyond compliance
+ - Sustainable Business Models / Water Energy Food Nexus /- authentic Sustainability Measurement State of the Art vs Weak Sustainability
+- Rebound
 
 Initial scope is to rapidly surface knowledge inside and outside INCOSE primarly linked to strong sustainability!
 
-The aim was to help SE community to 'explore' widely around "strong sustainability" to gauge what is the edge and "State of the Art"
- in fields such as:
-- sustainable business modeling ( from Business and Business school perspective) 
-- what is state of the Art in Metrics for strongl sustainability / showcase why the current reporting tools do not deliver 'sustainable' outcomes 
- or - what to consider before automating LCA etc
+    The aim was to help SE community to 'explore' widely around "strong sustainability" to gauge what is the edge and "State of the Art"
+     in fields such as:
+    - sustainable business modeling ( from Business and Business school perspective) 
+    - what is state of the Art in Metrics for strongl sustainability / showcase why the current reporting tools do not deliver 'sustainable' outcomes 
+     or - what to consider before automating LCA etc
 
-Exploration looks by definition not at what you know at can easily iterate around or at standard practice but seeks out novelty - niche and non conventional wasy of doing things - which is at the antipode of SE and Engineering practice.
+    Exploration looks by definition not at what you know at can easily iterate upon or at standard practice but seeks out novelty - niche 
+    and non-conventional wasy of doing things - which is at the antipode of SE and Engineering practice.
+
+ in the webinar series we made a trade off to start with exploration - and then move to exploitation 
 
 **Part 2:** June 2026 - December 2026
 
-Focus on Industry and CAB state of the ART or things from literature reviews
+**Focus on Industry and CAB state of the ART or things from literature reviews**
+if we find someone with time to surface - Focus on Industry and CAB state of the ART 
+- if not State of Art from Literature reviews
 
 
 ***
