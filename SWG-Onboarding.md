@@ -42,7 +42,8 @@ With the next new 'techno-solutionist' approach to the AI Data Centre problem of
 
  *   **We recognize that sustainability sits on a dynamic spectrum with inherent polarities**, is a multilevel endeavour, that all approaches are valid and necessary to raise the tide
 
- *  **simultaneously hospicing existing systems and building the 'new', re-contextualizing locally can mean many things 
+ *  **simultaneously hospicing existing systems and building the 'new', re-contextualizing locally can mean many things**
+- ie. could AI - be the means to locally 'recontextualize' what has been abstracted into Standards metrics and automation?
 
    * **Fom - weak - to - strong  on the one hand sustainability - with increasing weight given to concepts beyond traditional 'sustainability defintions"** on the other
 
@@ -122,13 +123,14 @@ Introduction: Combining SE and Sustainability means that the two communities mus
 
 ***
 
-* ####  Rebound
-TBD
+* ####  **Rebound**
+TBD links to Social WG
 
 
 ***
 
 * ###   WEFO
+link to
 
 ***
 
@@ -201,8 +203,8 @@ Focus on Industry and CAB state of the ART or things from literature reviews
 ***
 ### Tools
 
-- github 
-- youtube channel (TBD)
+- Github 
+- Youtube channel (TBD)
 - Telegram group (ask for access by contacting co-chair)
 - INCOSE suite of tools for members
 
