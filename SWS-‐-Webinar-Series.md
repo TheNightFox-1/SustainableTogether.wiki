@@ -37,20 +37,10 @@ if we find someone with time to surface - Focus on Industry and CAB state of the
 **2025**
 * **SWS 01 June 2025 - Sustainability Webinar Series - Episode 01 Systemic Tools to Tackle Rebound Effects in Design and Business**
 -----------------
-**Part 1**  **Advancing Circular Business Models: Anticipating Rebound Effects & Fostering Regeneration**
-Ankita Das - CircularX  Maastricht University - Circular X is an ambitious 7-year research project focused on experimentation with circular service business models. It is funded by the European Research Council (ERC) which supports top researchers from anywhere in the world.
-
-**Ankita Das** introduces the concept of rebound effects in circular economy initiatives and shows how the Circular Rebound Tool guides designers,     entrepreneurs, and consultants toward circular business models with genuinely lower environmental impact. She explains how lifecycle thinking, measurement metrics, and regenerative business model opportunities come together to prevent unintended consequences.
+Part 1 **Ankita Das** introduces the concept of rebound effects in circular economy initiatives and shows how the Circular Rebound Tool guides designers,     entrepreneurs, and consultants toward circular business models with genuinely lower environmental impact. She explains how lifecycle thinking, measurement metrics, and regenerative business model opportunities come together to prevent unintended consequences.
 
 Part 2** **Systemic Methods & Tools for Dealing with Environmental Complexity**
-Laetitia Borne**, is an Engineer a Master in digital Design (UX...) and currently on assignment with the IPPC, she specializes amongst other in collective      modelling approaches for complex socio technical environments.
-
-**Laetitia Borne ** presents a methodology grounded in systems thinking and systemic design to help teams understand environmental complexity and rebound           effects. She introduces two practical tools:
-     • Rebound Archetypes — a workshop and card-based method for identifying future rebound risks
-     • Magnitude — a prototype simulation tool for modeling direct and indirect impacts to support sustainable decision-making
-
-Both talks provide actionable insights for designers, engineers, and decision-makers seeking to build sustainable, regenerative solutions without falling into common rebound traps.
-
+**Laetitia Borne**, is an Engineer a Master in digital Design (UX...) and currently on assignment with the IPPC, she specializes amongst other in collective  modelling approaches for complex socio technical environments.
 
 ---------------------------------------------------------------------------------
 * **July 2025** **SWS 02 - Systematically Designing Business Fit for the Future**
