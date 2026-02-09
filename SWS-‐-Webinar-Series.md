@@ -85,7 +85,8 @@ Part 2 **"Systemic Methods & Tools for Dealing with Environmental Complexity"**
 
 **2026**
 
-**SWS - 11-January "UAF for Sustainability **
+
+**SWS - 11-January "UAF for Sustainability"**
 
 * **Aurelijus Morkevicius**, Dassault Systems . Talinn University
 
