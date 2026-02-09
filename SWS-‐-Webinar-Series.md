@@ -68,9 +68,13 @@ Part 2 **Systemic Methods & Tools for Dealing with Environmental Complexity**
 
 **SWS 10- December "Business Model LCA and Social LCA"**
 **Henrikke Baumann** Chalmers University Sweden
-
+---------------------------------------------------------------
 
 **2026**
 
 **SWS - 11- UAF for Sustainability **
 Aurelijus Morkevicius, Dassault Systems . Talinn University
+
+**SWS- 12  Sustainable Systems Engineering: a practical model based on ‘ecosystems thinking’ to develop more regenerative system"**
+Bart van Luling, Technical Director Dutch INCOSE chapter,  co-owner of the Dutch Boosting Group ,
+Sies Overbeek Systems Engineering consultant for the Dutch Boosting Group
