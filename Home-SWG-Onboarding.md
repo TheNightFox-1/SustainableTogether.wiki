@@ -40,6 +40,8 @@ AI technolgoies - Data Centres expose like no other the direct connection of dig
 
 With the next new 'techno-solutionist' approach to the AI Data Centre problem of WEF - has been to suggest space near orbit data centres instead - we might use this as a good example too begin with - ie. this exemplifies the blind spots - while sun/energy might be abundant cooling assured - what about the material footprints?
 
+the INCOSE SWG hence is looking to to foster systemic modelling - systematic engineering and 
+
  ## Starting Point: 
 
  *   **We recognize that sustainability sits on a dynamic spectrum with inherent polarities**, is a multilevel endeavour, that all approaches are valid and necessary to raise the tide
@@ -51,7 +53,7 @@ With the next new 'techno-solutionist' approach to the AI Data Centre problem of
 
    * **like flourshing , well being, and regeneration.**
 
-    All of the latter distinguish themselves by pursuing 'thriveability" as a strategic objectiv 
+    All of the latter distinguish themselves by pursuing 'thriveability" as a strategic implementation of advanced sustainable practices
     across all realms of 'sustainable action'in an organizations operations. 
 
     ![alt](url) include images and graphics gauges etc here [to do kdc]
