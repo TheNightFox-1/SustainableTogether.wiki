@@ -1,10 +1,7 @@
 ### Webinar Series
 
-
-
  - **August 2025 - May 2026:** bi-monthly to accomodate rapid learning and exploration mode 
  - **June 2026 - December 2026 ** monthly
-
 
 If you want to learn about our activities. Please check-up the on-boarding slides of our INCOSE Sustainability WG: https://tinyurl.com/363d78vt
 If you any questions feel free to rech out to sustainability@incose.net
@@ -58,46 +55,15 @@ Both talks provide actionable insights for designers, engineers, and decision-ma
 ---------------------------------------------------------------------------------
 * **July 2025** **SWS 02 - Systematically Designing Business Fit for the Future**
 
-
-**Antony Upward**
-
+**Antony Upward** a flourishing business architect
 **Flourishing Business Canvas**
 As a flourishing business architect, Antony Upward believes that business must play a key role in enabling
-the future well-being of humanity and all other life. He is the originator of the Flourishing Business Canvas.
-He is a Fellow of the Canadian Association of Management Consultants with 35 years of experience, a
-visiting professor at universities in Canada and Sweden, and holds a Master of Environmental Studies in
-Business Model Design and Sustainability from York University, Toronto, Canada. He was born in the UK and
-is now based in Toronto, Canada. Antony Upward/LinkedIn
-
-The Flourishing Business Canvas is a visual and collaborative tool to help us design businesses fit for our
-increasingly complex world. This tool allows leaders to create businesses that are socially beneficial,
-environmentally regenerative and financially rewarding in the 21st Century. flourishingbusiness.org
+ flourishingbusiness.org
 -------------------------------------------------------------------------------------------------------------
 
 **SWS- 03- August 2025** **Defining Needs and Requirements for Sustainability"**
-
-"During this presentation attendees will be introduced to sustainability in terms of engineered systems from the perspective of INCOSE Vision 2035 and SE HB V5.  A basic premise is that sustainability for an engineered system must be addressed up front of any project (as should system security, safety, resiliency, standards and regulations, and all the –ilities).  In doing so, sustainability must be clearly defined not only in the context of the organization, but also the system to be engineered and its external environment across its lifecycle.  
-Various definitions and perspectives of sustainability will be presented. Sustainability will be introduced in terms of a natural system, organizations, and then discussed in terms of a variety of engineered systems.  Necessary upfront activities will be introduced associated with defining lifecycle concepts, needs, and requirements for engineered systems from a sustainability perspective. 
-As part of the upfront activities, capabilities needed to achieve the project sustainability goals and objectives must be defined in terms of people, process, and products (engineered systems).  Those capabilities must be communicated within a well-formed set of needs that define the scope of the project in terms of sustainability and from which the design input requirements concerning sustainability will be transformed and against which the system will be validated."
-
 Lou Wheatcraft 
-Lou Wheatcraft is a senior consultant and managing member of Wheatland Consulting, LLC. Lou is
-an international expert in systems engineering with a focus on needs and requirements
-development, management, verification, and validation across the system lifecycle. Lou’s goal is to
-help systems engineers practice better systems engineering from a needs and requirements
-perspective across all lifecycle stages of system/product development. Getting the needs and
-requirements right upfront is key to a successful project. Lou has over 50 years’ experience in
-systems engineering, including 22 years in the United States Air Force. Lou has taught over 200
-requirement seminars over the last 25 years. Lou supports clients from government and industries
-involved in developing and managing systems and products including aerospace, defense, medical
-devices, consumer goods, transportation, and energy. Lou is very active in the INCOSE and is the
-current chair of the RWG. Lou is a principal author of several RWG manuals and guides including
-the Needs and Requirements Manual (NRM), Guide to Needs and Requirements GtNR), Guide to
-Verification and Validation (GtVV), and newly released version 4 of the Guide to Writing
-Requirements (GtWR). Lou has a BS degree in Electrical Engineering from Oklahoma State
-University; an MA degree in Computer Information Systems; an MS degree in Environmental
-Management; and has completed the course work for an MS degree in Studies of the Future from
-the University of Houston – Clear Lake.
+Lou Wheatcraft is a senior consultant and managing member of Wheatland Consulting,
 
 -----------------------------------------------------------
 **SWS- 04- September 2025 From Net Zero to Net Positive**
