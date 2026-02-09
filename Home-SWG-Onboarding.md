@@ -40,7 +40,7 @@ AI technolgoies - Data Centres expose like no other the direct connection of dig
 
 With the next new 'techno-solutionist' approach to the AI Data Centre problem of WEF - has been to suggest space near orbit data centres instead - we might use this as a good example too begin with - ie. this exemplifies the blind spots - while sun/energy might be abundant cooling assured - what about the material footprints?
 
-the INCOSE SWG hence is looking to to foster systemic modelling - systematic engineering and 
+INCOSE SWG  is looking to foster systemic modelling - systematic engineering and strategic implementation of advanced sustainabilty practice
 
  ## Starting Point: 
 
