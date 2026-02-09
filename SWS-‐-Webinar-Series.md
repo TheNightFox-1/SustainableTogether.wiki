@@ -22,9 +22,7 @@ Initial scope is to rapidly surface knowledge inside and outside INCOSE primarly
      or - what to consider before automating LCA etc
 
     Exploration looks by definition not at what you know at can easily iterate upon or at standard practice but seeks out novelty - niche 
-    and non-conventional wasy of doing things - which is at the antipode of SE and Engineering practice.
-
- in the webinar series we made a trade off to start with exploration - and then move to exploitation - 
+    and non-conventional wasy of doing things - which is at the antipode of SE and Engineering practice. In the webinar series we made a trade off to  start with exploration - and then move to exploitation.
 -------------------------------------------------------------
 **Part 2:** June 2026 - December 2026
 
