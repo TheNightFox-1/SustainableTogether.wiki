@@ -33,45 +33,44 @@ if we find someone with time to surface - Focus on Industry and CAB state of the
 - list et links of webinars:
 ------------------------------------
 **2025**
-* **SWS 01 June 2025 - Sustainability Webinar Series - Episode 01 Systemic Tools to Tackle Rebound Effects in Design and Business**
 
-Part 1 "Rebound effects in circular economy initiatives"**
-**Ankita Das
+**SWS 01 June 2025 "Systemic Tools to Tackle Rebound Effects in Design and Business**
+
+**Part 1 "Rebound effects in circular economy initiatives"**
+**Ankita Das**
 
 Part 2 **Systemic Methods & Tools for Dealing with Environmental Complexity**
-**Laetitia Borne**, is an Engineer a Master in digital Design (UX...) and currently on assignment with the IPPC, she specializes amongst other in collective  modelling approaches for complex socio technical environments.
+**Laetitia Borne**, is an Engineer a Master in digital Design (UX...) and currently on assignment with the IPPC, specialized in collective  modelling approaches for complex socio technical environments.
 
 **July 2025 SWS 02 - Systematically Designing Business Fit for the Future**
 **Antony Upward**,a flourishing business architect- Flourishing Business Canvas 
- flourishingbusiness.org
-
--------------------------------------------------------------------------------------------------------------
 
 **SWS- 03- August 2025 Defining Needs and Requirements for Sustainability"**
-Lou Wheatcraft is a senior consultant and managing member of Wheatland Consulting,
+**Lou Wheatcraft** is a senior consultant and managing member of Wheatland Consulting,
 
 **SWS- 04- September 2025 From Net Zero to Net Positive**
 **Franco Amalfi** Strategic Partnerships and Sustainability Cap Gemini
 
-**SWS- 05 October - Hacking Sustainability Standards to Achieve Authentic Sustainability"
-**Bill Baue**
+**SWS- 05 October - Hacking Sustainability Standards to Achieve Authentic Sustainability"**
+**Bill Baue** 3R.org
 
-**SWS - 06 November Collaborative Circular Business Models a Puzzle based Approach"
+**SWS - 06 November Collaborative Circular Business Models a Puzzle based Approach"**
 **Karl Eldebo** Environmental Technology and Management, University of Linkoeping, Sweden
 
-**SWS- 07-November Spaceship Earth from Metahpor to architectural Analog & Scotland 2070 a Vision"
-**Hillary Sillitto Incose Fellow** Scotland UK
+**SWS- 07-November Spaceship Earth from Metahpor to architectural Analog & Scotland 2070 a Vision"**
+**Hillary Sillitto** Incose Fellow Scotland UK
 
-**SWS-08-December- Positive Tipping Points and Positive Tipping Points Framework" 
+**SWS-08-December- Positive Tipping Points and Positive Tipping Points Framework"**
 **Timothy Lenton OBE** IPPC/Exeter Global Systems Institute UK
 
-**SWS 09- December- Systemic Design of Sustainable Business Models with SOS Approach"
-**Christopher Dormeier" Tu Braunschweig Germany
+**SWS 09- December- Systemic Design of Sustainable Business Models with SOS Approach"**
+**Christopher Dormeier** Tu Braunschweig Germany
 
-**SWS 10- December "Business Model LCA and Social LCA"
+**SWS 10- December "Business Model LCA and Social LCA"**
 **Henrikke Baumann** Chalmers University Sweden
 
 
 **2026**
 
 **SWS - 11- UAF for Sustainability **
+Aurelijus Morkevicius, Dassault Systems . Talinn University
