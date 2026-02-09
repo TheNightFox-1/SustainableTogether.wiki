@@ -58,7 +58,7 @@ Part 2 **"Systemic Methods & Tools for Dealing with Environmental Complexity"**
 
 **SWS- 05 October - "Hacking Sustainability Standards to Achieve Authentic Sustainability"**
 
-* **Bill Baue** 3R.org
+* **Bill Baue** 3R-0.org
 
 **SWS - 06 November "Collaborative Circular Business Models a Puzzle based Approach"**
 
@@ -85,22 +85,40 @@ Part 2 **"Systemic Methods & Tools for Dealing with Environmental Complexity"**
 
 **2026**
 
-**SWS - 11- "UAF for Sustainability **
+**SWS - 11-January "UAF for Sustainability **
 Aurelijus Morkevicius, Dassault Systems . Talinn University
 
-**SWS- 12  "Sustainable Systems Engineering: a practical model based on ‘ecosystems thinking’ to develop more regenerative system"**
+**SWS- 12 February, "Sustainable Systems Engineering: a practical model based on ‘ecosystems thinking’ to develop more regenerative system"**
 
 * **Bart van Luling**, Technical Director Dutch INCOSE chapter,  co-owner of the Dutch Boosting Group ,
 * **Sies Overbeek** Systems Engineering consultant for the Dutch Boosting Group
 
-**SWS - 13 "Introduction to the Future Fit Benchmark"**
+**SWS - 13 February "Introduction to the Future Fit Benchmark"**
 
 * **Martin Rich**
 
-**SWS - 14 "Introduction to the Absolute Environmental Sustainability Assessement"
+**SWS - 14 March "Introduction to the Absolute Environmental Sustainability Assessement and Guidance"**
 
-* **Anders Bjoern**
-* **Paulilo 
+* **Anders Bjoern**, Danish Technical University
+* **Andrea Paulilo, University College London, UK 
 
-**SWS - 15 "
+**SWS - 15 March "How to Design for Absolute Sustainability in a world of rebound effects?**
 
+* **Daniela Pigosso**, Danish Technical University 
+
+**SWS 16- ‘Systemic Perspective in process models for sustainability oriented business model innovation’**
+
+* **Christopher Dormeier, Technical University Braunschweig DE
+
+**SWS - 17 : April  "Configuration Management as a driver for Sustainability"**
+
+* **Sandrine Gonthier** Thales Group Configuration Management Expert
+* **Adriana De Souza** Design Organization Approval Supplier Control Manager Airbus.
+* **Haydn Jones** Environmental Regulatory Affairs Manager for Airbus in the UK.
+
+
+**SWS 18 May ‘Design theory for transition: Some insights from C-K design theory to manage creative preservation in systems engineering’
+
+* **Pascal le Masson**
+
+**SWS June  19 / 20 - WEF
