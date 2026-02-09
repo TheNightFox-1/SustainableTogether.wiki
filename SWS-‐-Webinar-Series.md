@@ -36,29 +36,24 @@ if we find someone with time to surface - Focus on Industry and CAB state of the
 ------------------------------------
 **2025**
 * **SWS 01 June 2025 - Sustainability Webinar Series - Episode 01 Systemic Tools to Tackle Rebound Effects in Design and Business**
------------------
-Part 1 **Ankita Das** introduces the concept of rebound effects in circular economy initiatives and shows how the Circular Rebound Tool guides designers,     entrepreneurs, and consultants toward circular business models with genuinely lower environmental impact. She explains how lifecycle thinking, measurement metrics, and regenerative business model opportunities come together to prevent unintended consequences.
 
-Part 2** **Systemic Methods & Tools for Dealing with Environmental Complexity**
+Part 1 "Rebound effects in circular economy initiatives"**
+**Ankita Das
+
+Part 2 **Systemic Methods & Tools for Dealing with Environmental Complexity**
 **Laetitia Borne**, is an Engineer a Master in digital Design (UX...) and currently on assignment with the IPPC, she specializes amongst other in collective  modelling approaches for complex socio technical environments.
 
----------------------------------------------------------------------------------
-* **July 2025** **SWS 02 - Systematically Designing Business Fit for the Future**
-
-Antony Upward,a flourishing business architect
-Flourishing Business Canvas
-As a flourishing business architect, Antony Upward believes that business must play a key role in enabling
+**July 2025 SWS 02 - Systematically Designing Business Fit for the Future**
+**Antony Upward**,a flourishing business architect- Flourishing Business Canvas 
  flourishingbusiness.org
+
 -------------------------------------------------------------------------------------------------------------
 
-**SWS- 03- August 2025** **Defining Needs and Requirements for Sustainability"**
-Lou Wheatcraft 
+**SWS- 03- August 2025 Defining Needs and Requirements for Sustainability"**
 Lou Wheatcraft is a senior consultant and managing member of Wheatland Consulting,
 
------------------------------------------------------------
 **SWS- 04- September 2025 From Net Zero to Net Positive**
-
-Franco Amalfi Strategic Partnerships and Sustainability Cap Gemini
+**Franco Amalfi** Strategic Partnerships and Sustainability Cap Gemini
 
 **SWS- 05 October - Hacking Sustainability Standards to Achieve Authentic Sustainability"
 **Bill Baue**
