@@ -102,7 +102,7 @@ Part 2 **"Systemic Methods & Tools for Dealing with Environmental Complexity"**
 **SWS - 14 March "Introduction to the Absolute Environmental Sustainability Assessement and Guidance"**
 
 * **Anders Bjoern**, Danish Technical University
-* **Andrea Paulilo, University College London, UK 
+* **Andrea Paulilo**, University College London, UK 
 
 **SWS - 15 March "How to Design for Absolute Sustainability in a world of Rebound effects?**
 
