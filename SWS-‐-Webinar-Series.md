@@ -86,7 +86,8 @@ Part 2 **"Systemic Methods & Tools for Dealing with Environmental Complexity"**
 **2026**
 
 **SWS - 11-January "UAF for Sustainability **
-Aurelijus Morkevicius, Dassault Systems . Talinn University
+
+* **Aurelijus Morkevicius**, Dassault Systems . Talinn University
 
 **SWS- 12 February, "Sustainable Systems Engineering: a practical model based on ‘ecosystems thinking’ to develop more regenerative system"**
 
