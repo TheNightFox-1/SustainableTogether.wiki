@@ -102,13 +102,15 @@ Aurelijus Morkevicius, Dassault Systems . Talinn University
 * **Anders Bjoern**, Danish Technical University
 * **Andrea Paulilo, University College London, UK 
 
-**SWS - 15 March "How to Design for Absolute Sustainability in a world of rebound effects?**
+**SWS - 15 March "How to Design for Absolute Sustainability in a world of Rebound effects?**
 
 * **Daniela Pigosso**, Danish Technical University 
 
+
 **SWS 16- ‘Systemic Perspective in process models for sustainability oriented business model innovation’**
 
-* **Christopher Dormeier, Technical University Braunschweig DE
+* **Christopher Dormeier** Technical University Braunschweig DE
+
 
 **SWS - 17 : April  "Configuration Management as a driver for Sustainability"**
 
@@ -117,7 +119,7 @@ Aurelijus Morkevicius, Dassault Systems . Talinn University
 * **Haydn Jones** Environmental Regulatory Affairs Manager for Airbus in the UK.
 
 
-**SWS 18 May ‘Design theory for transition: Some insights from C-K design theory to manage creative preservation in systems engineering’
+**SWS 18 May ‘Design theory for transition: Some insights from C-K design theory to manage creative preservation in systems engineering’**
 
 * **Pascal le Masson**
 
