@@ -45,8 +45,8 @@ Part 2** **Systemic Methods & Tools for Dealing with Environmental Complexity**
 ---------------------------------------------------------------------------------
 * **July 2025** **SWS 02 - Systematically Designing Business Fit for the Future**
 
-**Antony Upward** a flourishing business architect
-**Flourishing Business Canvas**
+Antony Upward,a flourishing business architect
+Flourishing Business Canvas
 As a flourishing business architect, Antony Upward believes that business must play a key role in enabling
  flourishingbusiness.org
 -------------------------------------------------------------------------------------------------------------
