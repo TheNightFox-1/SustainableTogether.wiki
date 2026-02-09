@@ -37,44 +37,70 @@ if we find someone with time to surface - Focus on Industry and CAB state of the
 **SWS 01 June 2025 "Systemic Tools to Tackle Rebound Effects in Design and Business**
 
 **Part 1 "Rebound effects in circular economy initiatives"**
-**Ankita Das**
 
-Part 2 **Systemic Methods & Tools for Dealing with Environmental Complexity**
-**Laetitia Borne**, is an Engineer a Master in digital Design (UX...) and currently on assignment with the IPPC, specialized in collective  modelling approaches for complex socio technical environments.
+* **Ankita Das**
 
-**July 2025 SWS 02 - Systematically Designing Business Fit for the Future**
-**Antony Upward**,a flourishing business architect- Flourishing Business Canvas 
+Part 2 **"Systemic Methods & Tools for Dealing with Environmental Complexity"**
 
-**SWS- 03- August 2025 Defining Needs and Requirements for Sustainability"**
-**Lou Wheatcraft** is a senior consultant and managing member of Wheatland Consulting,
+* **Laetitia Borne**, Engineer, a Master in digital Design (UX...) on assignment with the IPPC, specialized in collective  modelling approaches for complex socio technical environments.
 
-**SWS- 04- September 2025 From Net Zero to Net Positive**
-**Franco Amalfi** Strategic Partnerships and Sustainability Cap Gemini
+**July 2025 SWS 02 - "Systematically Designing Business Fit for the Futur"**
 
-**SWS- 05 October - Hacking Sustainability Standards to Achieve Authentic Sustainability"**
-**Bill Baue** 3R.org
+* **Antony Upward**,a flourishing business architect- Flourishing Business Canvas 
 
-**SWS - 06 November Collaborative Circular Business Models a Puzzle based Approach"**
-**Karl Eldebo** Environmental Technology and Management, University of Linkoeping, Sweden
+**SWS- 03- August 2025 "Defining Needs and Requirements for Sustainability"**
 
-**SWS- 07-November Spaceship Earth from Metahpor to architectural Analog & Scotland 2070 a Vision"**
-**Hillary Sillitto** Incose Fellow Scotland UK
+* **Lou Wheatcraft** is a senior consultant and managing member of Wheatland Consulting,
 
-**SWS-08-December- Positive Tipping Points and Positive Tipping Points Framework"**
-**Timothy Lenton OBE** IPPC/Exeter Global Systems Institute UK
+**SWS- 04- September 2025 "From Net Zero to Net Positive"**
 
-**SWS 09- December- Systemic Design of Sustainable Business Models with SOS Approach"**
-**Christopher Dormeier** Tu Braunschweig Germany
+* **Franco Amalfi** Strategic Partnerships and Sustainability Cap Gemini
+
+**SWS- 05 October - "Hacking Sustainability Standards to Achieve Authentic Sustainability"**
+
+* **Bill Baue** 3R.org
+
+**SWS - 06 November "Collaborative Circular Business Models a Puzzle based Approach"**
+
+* **Karl Eldebo** Environmental Technology and Management, University of Linkoeping, Sweden
+
+**SWS- 07-November "Spaceship Earth from Metahpor to Architectural Analog & Scotland 2070 a Vision"**
+
+* **Hillary Sillitto** Incose Fellow Scotland UK
+
+**SWS-08-December- "Positive Tipping Points and Positive Tipping Points Framework"**
+
+* **Timothy Lenton OBE** IPPC/Exeter Global Systems Institute UK
+
+**SWS 09- December- "Systemic Design of Sustainable Business Models with SOS Approach"**
+
+* **Christopher Dormeier** Tu Braunschweig Germany
 
 **SWS 10- December "Business Model LCA and Social LCA"**
-**Henrikke Baumann** Chalmers University Sweden
+
+* **Henrikke Baumann** Chalmers University Sweden
+
+
 ---------------------------------------------------------------
 
 **2026**
 
-**SWS - 11- UAF for Sustainability **
+**SWS - 11- "UAF for Sustainability **
 Aurelijus Morkevicius, Dassault Systems . Talinn University
 
-**SWS- 12  Sustainable Systems Engineering: a practical model based on ‘ecosystems thinking’ to develop more regenerative system"**
-Bart van Luling, Technical Director Dutch INCOSE chapter,  co-owner of the Dutch Boosting Group ,
-Sies Overbeek Systems Engineering consultant for the Dutch Boosting Group
+**SWS- 12  "Sustainable Systems Engineering: a practical model based on ‘ecosystems thinking’ to develop more regenerative system"**
+
+* **Bart van Luling**, Technical Director Dutch INCOSE chapter,  co-owner of the Dutch Boosting Group ,
+* **Sies Overbeek** Systems Engineering consultant for the Dutch Boosting Group
+
+**SWS - 13 "Introduction to the Future Fit Benchmark"**
+
+* **Martin Rich**
+
+**SWS - 14 "Introduction to the Absolute Environmental Sustainability Assessement"
+
+* **Anders Bjoern**
+* **Paulilo 
+
+**SWS - 15 "
+
