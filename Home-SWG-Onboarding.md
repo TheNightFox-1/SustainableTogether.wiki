@@ -1,6 +1,6 @@
-Welcome to the SustainableTogether wiki!
+# Welcome to the SustainableTogether wiki!
 
-# **Welcome to the INCOSE Sustainability Working Group  and "Sustainable Together Project" wiki!**
+## an Initiative by the INCOSE Sustainability Working Group 
 
 link to official website [TBD]
 
@@ -12,9 +12,6 @@ Hi fellow travellers we are glad to see you here, to join us in our collectif le
 
     Please show up with "humility" in our multi-, inter and hopefully transdisciplinary space 
     - to - inform - teach - learn  from each other. - please listen first, be prepared to reconsider, and remain open 
-
-
-## Introduction to INCOSE SWG
 
 ## **Preamble**
 
