@@ -1,4 +1,3 @@
-### Webinar Series
 
  - **August 2025 - May 2026:** bi-monthly to accomodate rapid learning and exploration mode 
  - **June 2026 - December 2026 ** monthly
