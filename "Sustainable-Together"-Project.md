@@ -1,6 +1,5 @@
-#  The "Sustainable Together Project Initiative"
 
-### Sustainable Together 
+## The "Sustainable Together Project Initiative"
 
 **`The "Sustainable Together Project":`**
 `is one of the activities of the SWG intitiated and led by Hamza Bassam`
