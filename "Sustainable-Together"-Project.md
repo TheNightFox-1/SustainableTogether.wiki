@@ -1,6 +1,6 @@
-* #### The "Sustainable Together Project Initiative"
+#  The "Sustainable Together Project Initiative"
 
-**"Sustainable Together" ** is one of the activities of the SWG intitiated and led by Hamza Bassam
+### Sustainable Together" ** is one of the activities of the SWG intitiated and led by Hamza Bassam
 
 **The "Sustainable Together Project"**
 set up to transform an existing conventional Business Model of a PV Company to:
