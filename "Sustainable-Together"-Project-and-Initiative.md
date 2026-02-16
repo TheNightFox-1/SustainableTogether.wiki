@@ -19,13 +19,13 @@ It is a "community work project" called "Sustainable Together" started IW 2025 i
 
 > **work streams in the "Sustainable Together Project"** share a joint space with the SWG activites but happen under the 'Sustainable Together project Umbrella"
 
-> * **Systems Thinking / Systems Dynamics for Circularity (?)** : meeting Wednesday afternoons ET contact Ivan Taylor
-> * **LCA** - contact Hamza
-> * **Strongly Sustainable Business Models** contact Hamza or Christopher
-> * **Ontologies**
-> * **Digital Engineering** Deepa
-> * **Sustainability Requirements** Lou Wheatcraft
-> * **Literature Review**
+> * **[Systems Thinking / Systems Dynamics for Circularity](https://miro.com/app/board/uXjVIFqF_ys=/?moveToWidget=3458764630308239301&cot=14) (?)** : meeting Wednesday afternoons ET contact Ivan Taylor
+> * **[LCA](https://miro.com/app/board/uXjVIFqF_ys=/?moveToWidget=3458764630308239841&cot=14)** - contact Hamza
+> * **[Strongly Sustainable Business Models](https://miro.com/app/board/uXjVIFqF_ys=/?moveToWidget=3458764630670812646&cot=14)** contact Hamza or Christopher
+> * **[Ontologies](https://miro.com/app/board/uXjVIFqF_ys=/?moveToWidget=3458764653468070756&cot=14) Miro Board
+> * **[Digital Engineering](https://miro.com/app/board/uXjVIFqF_ys=/?moveToWidget=3458764636370583876&cot=14)** Deepa
+> * **[Sustainability Requirements](https://miro.com/app/board/uXjVIFqF_ys=/?moveToWidget=3458764642260476908&cot=14)** Lou Wheatcraft
+> * **[Literature Review](https://miro.com/app/board/uXjVIFqF_ys=/?moveToWidget=3458764636670724051&cot=14)**
 
 
    >(this initial project idea might undergo change over time due to the collectif learning curves and the consideration of a twin and digital transition   rather than - a consecutive or non integrative approach to the business transformation)
