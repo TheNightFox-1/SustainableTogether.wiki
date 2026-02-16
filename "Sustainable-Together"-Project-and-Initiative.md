@@ -17,7 +17,7 @@ It is a "community work project" called "Sustainable Together" started IW 2025 i
 
 **"Sustainable Together" project work streams:**
 
-> **sub work streams in the "Sustainable Together Project"** share a joint space with the SWG activites but happen under the 'Sustainable Together project Umbrella"
+> **work streams in the "Sustainable Together Project"** share a joint space with the SWG activites but happen under the 'Sustainable Together project Umbrella"
 
 > * **Systems Thinking / Systems Dynamics for Circularity (?)** : meeting Wednesday afternoons ET contact Ivan Taylor
 > * **LCA** - contact Hamza
