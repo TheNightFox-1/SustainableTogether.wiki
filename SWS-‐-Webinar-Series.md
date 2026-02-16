@@ -29,11 +29,13 @@ Focus on Industry and CAB state of the ART or things from literature reviews
 if we find someone with time to surface - Focus on Industry and CAB state of the ART -- if not State of Art from Literature reviews
 
 -----------------------------------------------------------------------------------------------------------
-- list et links of webinars:
+- list et links of webinars: to come next to episodes below
 ------------------------------------
+## Episodes
+
 **2025**
 
-**SWS 01 June 2025 "Systemic Tools to Tackle Rebound Effects in Design and Business**
+### **SWS 01 June 2025 "Systemic Tools to Tackle Rebound Effects in Design and Business**
 
 **Part 1 "Rebound effects in circular economy initiatives"**
 
@@ -43,23 +45,23 @@ Part 2 **"Systemic Methods & Tools for Dealing with Environmental Complexity"**
 
 * **Laetitia Borne**, Engineer, a Master in digital Design (UX...) on assignment with the IPPC, specialized in collective  modelling approaches for complex socio technical environments. France
 
-**July 2025 SWS 02 - "Systematically Designing Business Fit for the Futur"**
+### **July 2025 SWS 02 - "Systematically Designing Business Fit for the Futur"**
 
 * **Antony Upward**, a flourishing business architect- Flourishing Business Canva, Canada 
 
-**SWS- 03- August 2025 "Defining Needs and Requirements for Sustainability"**
+### **SWS- 03- August 2025 "Defining Needs and Requirements for Sustainability"**
 
 * **Lou Wheatcraft** is a senior consultant and managing member of Wheatland Consulting, USA
 
-**SWS- 04- September 2025 "From Net Zero to Net Positive"**
+### **SWS- 04- September 2025 "From Net Zero to Net Positive"**
 
 * **Franco Amalfi** Strategic Partnerships and Sustainability Cap Gemini, North America
 
-**SWS- 05 October - "Hacking Sustainability Standards to Achieve Authentic Sustainability"**
+### **SWS- 05 October - "Hacking Sustainability Standards to Achieve Authentic Sustainability"**
 
 * **Bill Baue** 3R-0.org USA
 
-**SWS - 06 November "Collaborative Circular Business Models a Puzzle based Approach"**
+### **SWS - 06 November "Collaborative Circular Business Models a Puzzle based Approach"**
 
 * **Karl Eldebo** Environmental Technology and Management, University of Linkoeping, Sweden
 
