@@ -35,23 +35,23 @@ if we find someone with time to surface - Focus on Industry and CAB state of the
 
 **2025**
 
- **SWS 01 June 2025 "Systemic Tools to Tackle Rebound Effects in Design and Business**
+###  **SWS 01 June 2025 "Systemic Tools to Tackle Rebound Effects in Design and Business**
 
-**Part 1 "Rebound effects in circular economy initiatives"**
+* **Part 1 "Rebound effects in circular economy initiatives"**
 
-* **Ankita Das** Circular X, Netherlands
+**Ankita Das** Circular X, Netherlands
 
-Part 2 **"Systemic Methods & Tools for Dealing with Environmental Complexity"**
+* **Part 2 **"Systemic Methods & Tools for Dealing with Environmental Complexity"**
 
-* **Laetitia Borne**, Engineer, a Master in digital Design (UX...) on assignment with the IPPC, specialized in collective  modelling approaches for complex socio technical environments. France
+**Laetitia Borne**, Engineer, a Master in digital Design (UX...) on assignment with the IPPC, specialized in collective  modelling approaches for complex socio technical environments. France
 
  **July 2025 SWS 02 - "Systematically Designing Business Fit for the Futur"**
 
-* **Antony Upward**, a flourishing business architect- Flourishing Business Canva, Canada 
+* **Antony Upward**, a flourishing business architect- Flourishing Business Canva, Canada
 
 ### **SWS- 03- August 2025 "Defining Needs and Requirements for Sustainability"**
 
-* **Lou Wheatcraft** is a senior consultant and managing member of Wheatland Consulting, USA
+**Lou Wheatcraft** is a senior consultant and managing member of Wheatland Consulting, USA
 
 ### **SWS- 04- September 2025 "From Net Zero to Net Positive"**
 
