@@ -28,3 +28,7 @@ It is a "community work project" called "Sustainable Together" started IW 2025 i
 > * **Systems Thinking / Systems Dynamics for Circularity (?)** : meeting Wednesday afternoons ET contact Ivan Taylor
 > * **LCA** - contact Hamza
 > * **Strongly Sustainable Business Models** contact Hamza or Christopher Dormeier or Kai
+> * **Ontologies
+> * **Digital Engineering Deepa
+> * **Sustainability Requirements Lou 
+> * **Literature Review
