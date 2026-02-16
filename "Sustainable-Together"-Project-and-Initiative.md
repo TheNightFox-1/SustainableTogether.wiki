@@ -1,9 +1,9 @@
 * #### The "Sustainable Together Project Initiative"
 
-"Sustainable Together" is one of the activities of the SWG intitiated and led by Hamza Bassam
+**"Sustainable Together" ** is one of the activities of the SWG intitiated and led by Hamza Bassam
 
-> The "Sustainable Together Project"
-> Initially set up to transform an existing conventional Business Model of a PV Company to:
+**The "Sustainable Together Project"**
+set up to transform an existing conventional Business Model of a PV Company to:
 
 > a) be fully circular technical and biological cycle and/or regenerative
 > b) work digitze and transform the entire Product life cycle 
@@ -32,9 +32,9 @@ It is a "community work project" called "Sustainable Together" started IW 2025 i
 > * **[Literature Review](https://miro.com/app/board/uXjVIFqF_ys=/?moveToWidget=3458764636670724051&cot=14)**
 
 
-   >(this initial project idea might undergo change over time due to the collectif learning curves and the consideration of a twin and digital transition   rather than - a consecutive or non integrative approach to the business transformation)
+  *  (this initial project idea might undergo change over time due to the collectif learning curves and the consideration of a twin and digital transition   rather than - a consecutive or non integrative approach to the business transformation)
 
-   >Amongst other, the project seeks to inform the SE Process by addressing perceived gap's between **Enterprise Architecture, Business Model and Business   Model Re-engineering**, to translate this into MBSE models, made available in an open source project on github, with the purpose of creating a digital knowledge hub, a reference space and a germ for reaching higher levels of strongly sustainable impacts across the social and environmental realm technical realm or to inform future eco-socio-technical system design.
+  *  Amongst other, the project seeks to inform the SE Process by addressing perceived gap's between **Enterprise Architecture, Business Model and Business   Model Re-engineering**, to translate this into MBSE models, made available in an open source project on github, with the purpose of creating a digital knowledge hub, a reference space and a germ for reaching higher levels of strongly sustainable impacts across the social and environmental realm technical realm or to inform future eco-socio-technical system design.
 
-   >We acknowledge the fact that business models are not set in stone and not roadmaps or business plans - the exploration seeks to develop a flexible layor for 'exploration' of viable alternatives - and - recognizes that is does not operate in the 'exploitation' side of business process often linked to big industrial players like CAB companies. But the same way that CAB companies create hybrid innovation spaces open to start up - co-creation- in order to create explorative capabilities - the - "Sustainable Together Project" seeks to provide a secure applied learning space with a concrete case study and contrete tools ...
+  *  We acknowledge the fact that business models are not set in stone and not roadmaps or business plans - the exploration seeks to develop a flexible layor for 'exploration' of viable alternatives - and - recognizes that is does not operate in the 'exploitation' side of business process often linked to big industrial players like CAB companies. But the same way that CAB companies create hybrid innovation spaces open to start up - co-creation- in order to create explorative capabilities - the - "Sustainable Together Project" seeks to provide a secure applied learning space with a concrete case study and contrete tools ...
 
