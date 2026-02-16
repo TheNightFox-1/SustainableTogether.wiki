@@ -35,7 +35,7 @@ if we find someone with time to surface - Focus on Industry and CAB state of the
 
 **2025**
 
-### **SWS 01 June 2025 "Systemic Tools to Tackle Rebound Effects in Design and Business**
+ **SWS 01 June 2025 "Systemic Tools to Tackle Rebound Effects in Design and Business**
 
 **Part 1 "Rebound effects in circular economy initiatives"**
 
@@ -45,7 +45,7 @@ Part 2 **"Systemic Methods & Tools for Dealing with Environmental Complexity"**
 
 * **Laetitia Borne**, Engineer, a Master in digital Design (UX...) on assignment with the IPPC, specialized in collective  modelling approaches for complex socio technical environments. France
 
-### **July 2025 SWS 02 - "Systematically Designing Business Fit for the Futur"**
+ **July 2025 SWS 02 - "Systematically Designing Business Fit for the Futur"**
 
 * **Antony Upward**, a flourishing business architect- Flourishing Business Canva, Canada 
 
