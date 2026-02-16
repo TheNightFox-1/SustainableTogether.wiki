@@ -65,19 +65,19 @@ Part 2 **"Systemic Methods & Tools for Dealing with Environmental Complexity"**
 
 * **Karl Eldebo** Environmental Technology and Management, University of Linkoeping, Sweden
 
-**SWS- 07-November "Spaceship Earth from Metahpor to Architectural Analog & Scotland 2070 a Vision"**
+### **SWS- 07-November "Spaceship Earth from Metahpor to Architectural Analog & Scotland 2070 a Vision"**
 
 * **Hillary Sillitto** Incose Fellow Scotland UK
 
-**SWS-08-December- "Positive Tipping Points and Positive Tipping Points Framework"**
+### **SWS-08-December- "Positive Tipping Points and Positive Tipping Points Framework"**
 
 * **Timothy Lenton OBE** IPPC/Exeter Global Systems Institute UK
 
-**SWS 09- December- "Systemic Design of Sustainable Business Models with SOS Approach"**
+### **SWS 09- December- "Systemic Design of Sustainable Business Models with SOS Approach"**
 
 * **Christopher Dormeier** Tu Braunschweig Germany
 
-**SWS 10- December "Business Model LCA and Social LCA"**
+### **SWS 10- December "Business Model LCA and Social LCA"**
 
 * **Henrikke Baumann** Chalmers University Sweden
 
@@ -87,16 +87,16 @@ Part 2 **"Systemic Methods & Tools for Dealing with Environmental Complexity"**
 **2026**
 
 
-**SWS - 11-January "UAF for Sustainability"**
+### **SWS - 11-January "UAF for Sustainability"**
 
 * **Aurelijus Morkevicius**, Dassault Systems . Talinn University Estonia
 
-**SWS- 12 February, "Sustainable Systems Engineering: a practical model based on ‘ecosystems thinking’ to develop more regenerative system"**
+### **SWS- 12 February, "Sustainable Systems Engineering: a practical model based on ‘ecosystems thinking’ to develop more regenerative system"**
 
 * **Bart van Luling**, Technical Director Dutch INCOSE chapter,  co-owner of the Dutch Boosting Group , Netherlands
 * **Sies Overbeek** Systems Engineering consultant for the Dutch Boosting Group
 
-**SWS - 13 February "Introduction to the Future Fit Benchmark"**
+### **SWS - 13 February "Introduction to the Future Fit Benchmark"**
 
 * **Martin Rich**, UK
 
