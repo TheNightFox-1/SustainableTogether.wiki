@@ -2,7 +2,7 @@
 
 ## an Initiative by the INCOSE Sustainability Working Group 
 
-link to official website [TBD]
+**[link to official website](https://www.incose.org/group/sustainability-working-group/)**
 
 Hi fellow travellers we are glad to see you here, to join us in our collectif learning curve and process about how to transform SE into a 'sustainble discipline that serves to....(...)
 
