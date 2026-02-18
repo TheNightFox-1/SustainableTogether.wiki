@@ -31,11 +31,12 @@ if we find someone with time to surface - Focus on Industry and CAB state of the
 -----------------------------------------------------------------------------------------------------------
 - list et links of webinars: to come next to episodes below
 ------------------------------------
-## Episodes
+
+Episodes
 
 **2025**
 
-###  **SWS 01 June 2025 "Systemic Tools to Tackle Rebound Effects in Design and Business**
+**SWS 01 June 2025 "Systemic Tools to Tackle Rebound Effects in Design and Business**
 
 * **Part 1 "Rebound effects in circular economy initiatives"**
 
@@ -49,35 +50,35 @@ if we find someone with time to surface - Focus on Industry and CAB state of the
 
 * **Antony Upward**, a flourishing business architect- Flourishing Business Canva, Canada
 
-### **SWS- 03- August 2025 "Defining Needs and Requirements for Sustainability"**
+**SWS- 03- August 2025 "Defining Needs and Requirements for Sustainability"**
 
 **Lou Wheatcraft** is a senior consultant and managing member of Wheatland Consulting, USA
 
-### **SWS- 04- September 2025 "From Net Zero to Net Positive"**
+**SWS- 04- September 2025 "From Net Zero to Net Positive"**
 
 * **Franco Amalfi** Strategic Partnerships and Sustainability Cap Gemini, North America
 
-### **SWS- 05 October - "Hacking Sustainability Standards to Achieve Authentic Sustainability"**
+**SWS- 05 October - "Hacking Sustainability Standards to Achieve Authentic Sustainability"**
 
 * **Bill Baue** 3R-0.org USA
 
-### **SWS - 06 November "Collaborative Circular Business Models a Puzzle based Approach"**
+**SWS - 06 November "Collaborative Circular Business Models a Puzzle based Approach"**
 
 * **Karl Eldebo** Environmental Technology and Management, University of Linkoeping, Sweden
 
-### **SWS- 07-November "Spaceship Earth from Metahpor to Architectural Analog & Scotland 2070 a Vision"**
+**SWS- 07-November "Spaceship Earth from Metahpor to Architectural Analog & Scotland 2070 a Vision"**
 
 * **Hillary Sillitto** Incose Fellow Scotland UK
 
-### **SWS-08-December- "Positive Tipping Points and Positive Tipping Points Framework"**
+**SWS-08-December- "Positive Tipping Points and Positive Tipping Points Framework"**
 
 * **Timothy Lenton OBE** IPPC/Exeter Global Systems Institute UK
 
-### **SWS 09- December- "Systemic Design of Sustainable Business Models with SOS Approach"**
+ **SWS 09- December- "Systemic Design of Sustainable Business Models with SOS Approach"**
 
 * **Christopher Dormeier** Tu Braunschweig Germany
 
-### **SWS 10- December "Business Model LCA and Social LCA"**
+**SWS 10- December "Business Model LCA and Social LCA"**
 
 * **Henrikke Baumann** Chalmers University Sweden
 
@@ -87,16 +88,16 @@ if we find someone with time to surface - Focus on Industry and CAB state of the
 **2026**
 
 
-### **SWS - 11-January "UAF for Sustainability"**
+**SWS - 11-January "UAF for Sustainability"**
 
 * **Aurelijus Morkevicius**, Dassault Systems . Talinn University Estonia
 
-### **SWS- 12 February, "Sustainable Systems Engineering: a practical model based on ‘ecosystems thinking’ to develop more regenerative system"**
+**SWS- 12 February, "Sustainable Systems Engineering: a practical model based on ‘ecosystems thinking’ to develop more regenerative system"**
 
 * **Bart van Luling**, Technical Director Dutch INCOSE chapter,  co-owner of the Dutch Boosting Group , Netherlands
 * **Sies Overbeek** Systems Engineering consultant for the Dutch Boosting Group
 
-### **SWS - 13 February "Introduction to the Future Fit Benchmark"**
+ **SWS - 13 February "Introduction to the Future Fit Benchmark"**
 
 * **Martin Rich**, UK
 
