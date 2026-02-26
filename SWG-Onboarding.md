@@ -82,10 +82,10 @@ TBD
 
 * **Work Streams** see also 
 
-* **ALIRESIS project** on standards
-* **Technosolutionism** led by Alain 
-* **Rebound** tbd
-* **Sustainable Together"** led by Hamza
+> * **ALIRESIS project** on standards
+> * **Technosolutionism** led by Alain 
+> * **Rebound** tbd
+> * **Sustainable Together"** led by Hamza
 
 
 * **"Sustainable Together" Project working group:**  open to non INCOSE members
