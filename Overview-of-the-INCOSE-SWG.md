@@ -2,7 +2,7 @@ Intro into the INCOSE Sustainability working group
 
 - founded in 2024 it is an INCOSE group of groups
 - the regular working group projects are listed below 
-- we these working groups are for INCOSE members
+- some initiatives and projects are for are for INCOSE members most are also open to non members
 
 ## **Activities**
    
