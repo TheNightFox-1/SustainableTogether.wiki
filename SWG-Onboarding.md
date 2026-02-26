@@ -82,8 +82,9 @@ TBD
 
 * **Work Streams** see also 
 
-> * **ALIRESIS project** on standards
-> * **Technosolutionism** led by Alain 
+> * **ALIRESIS project** on standards Guilleaume
+> * **Technosolutionism** led by Alain D.
+> * **WEFO Alan H. (CAB...)
 > * **Rebound** tbd
 > * **Sustainable Together"**  Project working group:led by Hamza open to non INCOSE members
 
