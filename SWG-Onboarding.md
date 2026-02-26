@@ -85,10 +85,9 @@ TBD
 > * **ALIRESIS project** on standards
 > * **Technosolutionism** led by Alain 
 > * **Rebound** tbd
-> * **Sustainable Together"** led by Hamza
+> * **Sustainable Together"**  Project working group:led by Hamza open to non INCOSE members
 
-
-* **"Sustainable Together" Project working group:**  open to non INCOSE members
+> > within sustainable together there are various work streams : Digital Engineering, LCA, Strongly Sustainable Business Models, Literature Review, Ontology, Systems Thinking...please see also the page for "Sustainable together for more details.
 
 
 
