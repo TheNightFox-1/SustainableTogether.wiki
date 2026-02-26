@@ -1,4 +1,4 @@
-# Welcome to the SustainableTogether wiki!
+# Welcome to the INCOSE Sustainable Together wiki!
 
 ## an Initiative by the INCOSE Sustainability Working Group 
 
